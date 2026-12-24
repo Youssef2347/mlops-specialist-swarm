@@ -1,0 +1,15 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# SQLite runtime checkpoints (logs & deliverables are tracked intentionally)
+checkpoints/*.sqlite*
+*.db-shm
+*.db-wal
+
+# OS metadata
+.DS_Store
